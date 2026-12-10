@@ -43,8 +43,3 @@ research_interests --show
 - **Malyi, M., Shek, J., & Biscaya, A. (2026). Exploratory Semantic Reliability Analysis of Wind Turbine Maintenance Logs using Large Language Models.** <br> *IET Renewable Power Generation* 20, no. 1: e70327. [doi:10.1049/rpg2.70327](https://doi.org/10.1049/rpg2.70327) <br> Related GitHub repo: [llm-semantic-maintenance-logs-analysis](https://github.com/mvmalyi/llm-semantic-maintenance-logs-analysis) 
 - **Malyi, M., Shek, J., McDonald, A., & Biscaya, A. (2026). A Comparative Benchmark of Large Language Models for Labelling Wind Turbine Maintenance Logs.** <br> *IET Renewable Power Generation* 20, no. 1: e70212. [doi:10.1049/rpg2.70212](https://doi.org/10.1049/rpg2.70212) <br> Related GitHub repo: [wind-farm-maintenance-logs-labelling-with-llms](https://github.com/mvmalyi/wind-farm-maintenance-logs-labelling-with-llms)
 - **Malyi, M., Shek, J., McDonald, A. (2025). Wind Turbine Reliability Analysis Using SCADA and Maintenance Data.** <br> URL: [doi:10.1007/978-3-032-08953-3_18](https://doi.org/10.1007/978-3-032-08953-3_18). <br> Published in Springer Nature proceedings: *Solar and Wind Beyond Limits for Technology, Policy, and Practice – 5th Annual Solar and Wind Power Conference*, pp. 185–192.
-
-### 🔍 Work in Progress:
-
-- Wind Turbine Reliability Analysis Combining Operational Data from Multiple Farms
-- Improved Failure Mode and Effects Analysis of Wind Farms
